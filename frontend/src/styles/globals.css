@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+body { background: #0f0f0f; color: #f0f0f0; }
+
+.btn {
+  @apply px-4 py-2 rounded-lg font-semibold transition-all duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+.btn-red    { @apply btn bg-red-600 hover:bg-red-700 text-white; }
+.btn-gray   { @apply btn bg-zinc-700 hover:bg-zinc-600 text-white; }
+.btn-green  { @apply btn bg-green-600 hover:bg-green-700 text-white; }
+.btn-outline { @apply btn border border-zinc-600 hover:bg-zinc-800 text-zinc-200; }
+.input {
+  @apply w-full px-3 py-2 bg-zinc-800 border border-zinc-700 rounded-lg text-white placeholder-zinc-500 focus:outline-none focus:border-red-500;
+}
+.card {
+  @apply bg-zinc-900 border border-zinc-800 rounded-xl p-5;
+}
+.badge-live    { @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-red-600 text-white; }
+.badge-ended   { @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-zinc-600 text-zinc-300; }
+.badge-pending { @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-yellow-600/20 text-yellow-400; }
+.badge-accepted { @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-green-600/20 text-green-400; }
+.badge-refused  { @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-red-600/20 text-red-400; }

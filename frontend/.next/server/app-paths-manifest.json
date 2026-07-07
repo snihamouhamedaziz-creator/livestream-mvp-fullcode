@@ -1,0 +1,7 @@
+{
+  "/login/page": "app/login/page.js",
+  "/register/page": "app/register/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/streams/new/page": "app/streams/new/page.js",
+  "/streams/[id]/page": "app/streams/[id]/page.js"
+}
